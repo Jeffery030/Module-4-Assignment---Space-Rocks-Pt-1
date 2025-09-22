@@ -1,0 +1,1 @@
+I submitted my work, even though the code isn't finished and has some errors and bugs. I just wanted to let you know that I'm making an effort, and I will resubmit it once I’ve had time to review it and fix the bugs.
